@@ -1,4 +1,4 @@
-# Classificação de radiografias torácicas
+# **[CovidScan-AI](https://github.com/Pedrh316/CovidScan-AI)**
 
 Projeto acadêmico de processamento de imagens para classificação binária de radiografias PA do tórax entre as classes **COVID-19** e **normal**. O treinamento e a avaliação estão implementados no notebook `backend/notebooks/analysis.ipynb`.
 
@@ -30,7 +30,7 @@ O notebook divide as imagens de forma estratificada em treino, validação e tes
 
 ## Dataset
 
-Baixe o conjunto **[COVID-19 & Normal Posteroanterior (PA) X-rays no Kaggle](https://www.kaggle.com/datasets/tarandeep97/covid19-normal-posteroanteriorpa-xrays)**. É necessário ter acesso ao Kaggle e aceitar os termos de uso aplicáveis.
+Baixe o conjunto **[COVID-19 &amp; Normal Posteroanterior (PA) X-rays no Kaggle](https://www.kaggle.com/datasets/tarandeep97/covid19-normal-posteroanteriorpa-xrays)**. É necessário ter acesso ao Kaggle e aceitar os termos de uso aplicáveis.
 
 Extraia e organize as imagens diretamente nas pastas de classe:
 
@@ -80,3 +80,6 @@ Ao final, os pesos treinados são salvos em `backend/models/` com nomes versiona
 O treinamento/avaliação está no notebook. `backend/main.py` está vazio e `frontend/` ainda não contém aplicação; portanto, o projeto atualmente não oferece uma API ou interface web executável.
 
 Os resultados já registrados no CSV são resultados experimentais do conjunto de teste utilizado pelo notebook. O conjunto observado é pequeno e os resultados não demonstram generalização para outros hospitais, populações ou equipamentos.
+
+Link do Github:
+[github.com/Pedrh316/CovidScan-AI](https://github.com/Pedrh316/CovidScan-AI)
