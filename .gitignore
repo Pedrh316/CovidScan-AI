@@ -1,0 +1,9 @@
+# Ignore dataset files while keeping the directory structure in Git.
+backend/datasets/**
+!backend/datasets/**/
+!backend/datasets/**/.gitkeep
+
+# Ignore local environments and generated model weights.
+backend/.venv/
+backend/*.pt
+backend/models/*.pt
